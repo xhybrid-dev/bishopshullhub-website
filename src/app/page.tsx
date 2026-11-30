@@ -191,15 +191,20 @@ export default function HomePage() {
                 Every 3rd Saturday
               </p>
             </div>
-            <Button asChild size="lg" className="w-fit rounded-xl">
-              <a 
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdbFE1XNPMMnVcUxeR7XnxVJa-qyC7vrPxmlgF3g4AXDmzkoA/viewform" 
-                target="_blank" 
-                rel="noopener noreferrer"
-              >
-                Register Interest
-              </a>
-            </Button>
+            <div className="flex flex-wrap gap-3">
+              <Button asChild size="lg" className="w-fit rounded-xl">
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSdbFE1XNPMMnVcUxeR7XnxVJa-qyC7vrPxmlgF3g4AXDmzkoA/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Register Interest
+                </a>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="w-fit rounded-xl">
+                <Link href="/youth-club">Find out more</Link>
+              </Button>
+            </div>
           </div>
           <div className="relative h-[250px] md:h-auto">
             <Image
