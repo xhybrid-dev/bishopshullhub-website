@@ -109,6 +109,7 @@
 .yc .cta{border-radius:16px;border:2px solid var(--black);background:var(--black);color:#fff;padding:16px;box-shadow:var(--sticker)}
 .yc .cta .lab{display:block;margin-bottom:12px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#a1a1aa}
 .yc .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 20px;border-radius:99px;border:2px solid var(--yellow);background:var(--yellow);color:var(--black);text-align:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:1.05rem;line-height:1.2;transition:transform .2s,background .2s,border-color .2s}
+.yc .btn{cursor:pointer}
 .yc .btn:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
 .yc .btn:active{transform:none}
 .yc .btn:focus-visible,.yc .copy:focus-visible,.yc .share:focus-visible,.yc .mail:focus-visible{outline-color:#fff}
@@ -119,6 +120,23 @@
 .yc .copy{flex:none;min-height:40px;padding:6px 16px;border:0;border-radius:99px;background:#fff;color:var(--black);font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;transition:background .15s,transform .15s}
 .yc .copy:hover{background:var(--yellow)}
 .yc .copy:active{transform:scale(.95)}
+/* human check shown before the address is revealed */
+.yc .check{position:relative;margin-top:12px;padding:14px 14px 12px;border-radius:16px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.1)}
+.yc .check .q{display:block;font-size:1rem;font-weight:800;color:var(--yellow)}
+.yc .check .hint{display:block;margin-top:2px;font-size:.78rem;font-weight:600;color:#a1a1aa}
+.yc .check .row{display:flex;gap:8px;margin-top:10px}
+.yc .check .ans{flex:1 1 auto;min-width:0;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid transparent;background:#fff;color:var(--black);font:inherit;font-size:1rem;font-weight:700}
+.yc .check .ans:disabled{opacity:.7}
+.yc .check .ans:focus-visible,.yc .check .go:focus-visible,.yc .check .cancel:focus-visible{outline-color:#fff}
+.yc .check .go{flex:none;min-height:44px;padding:8px 20px;border:0;border-radius:99px;background:var(--yellow);color:var(--black);font:inherit;font-size:.9rem;font-weight:800;cursor:pointer;transition:background .15s,transform .15s}
+.yc .check .go:hover:not(:disabled){background:#fff}
+.yc .check .go:active:not(:disabled){transform:scale(.95)}
+.yc .check .go:disabled{opacity:.55;cursor:default}
+.yc .check .note{margin-top:8px;font-size:.8rem;font-weight:700;color:#ff9db5}
+.yc .check .cancel{margin-top:8px;padding:0;border:0;background:none;color:#d4d4d8;font:inherit;font-size:.78rem;font-weight:700;text-decoration:underline;cursor:pointer}
+.yc .check .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;overflow:hidden}
+.yc .ok{margin-top:10px;font-size:.8rem;font-weight:700;line-height:1.45;color:#86efac}
+.yc .mail-hidden{display:inline-block;margin-top:2px;color:#d4d4d8;font-size:.85rem;font-weight:700}
 .yc .share{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:8px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
 .yc .share:hover{background:var(--blue);border-color:var(--blue);color:var(--black)}
 @media(min-width:640px){.yc .cta{padding:20px}}
