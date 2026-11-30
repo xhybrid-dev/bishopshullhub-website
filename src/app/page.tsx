@@ -8,8 +8,8 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import HeroSection from '@/components/HeroSection';
 import ReviewsCarousel from '@/components/ReviewsCarousel';
 import DroneTourSection from '@/components/DroneTourSection';
-import GrottoBanner from '@/components/christmas/GrottoBanner';
-import { grottoFontVars } from '@/app/christmas2026/fonts';
+import YouthClubBanner from '@/components/youth-club/YouthClubBanner';
+import { youthClubFontVars } from '@/app/youth-club/fonts';
 
 export default function HomePage() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-bg');
@@ -20,8 +20,8 @@ export default function HomePage() {
       {/* Hero Section - Parallax with frosted glass scroll effect */}
       <HeroSection heroImageUrl={heroImage?.imageUrl || "https://picsum.photos/seed/bhh-hero/1200/600"} />
 
-      {/* Santa Grotto promo — hides itself once the event is over */}
-      <GrottoBanner className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${grottoFontVars}`} />
+      {/* Youth Club promo — sits over the bottom edge of the hero */}
+      <YouthClubBanner className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${youthClubFontVars}`} />
 
       {/* Primary Call to Action Cards */}
       <section className="container mx-auto px-4 -mt-2 md:-mt-8 relative z-30">
@@ -191,15 +191,20 @@ export default function HomePage() {
                 Every 3rd Saturday
               </p>
             </div>
-            <Button asChild size="lg" className="w-fit rounded-xl">
-              <a 
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdbFE1XNPMMnVcUxeR7XnxVJa-qyC7vrPxmlgF3g4AXDmzkoA/viewform" 
-                target="_blank" 
-                rel="noopener noreferrer"
-              >
-                Register Interest
-              </a>
-            </Button>
+            <div className="flex flex-wrap gap-3">
+              <Button asChild size="lg" className="w-fit rounded-xl">
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSdbFE1XNPMMnVcUxeR7XnxVJa-qyC7vrPxmlgF3g4AXDmzkoA/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Register Interest
+                </a>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="w-fit rounded-xl">
+                <Link href="/youth-club">Find out more</Link>
+              </Button>
+            </div>
           </div>
           <div className="relative h-[250px] md:h-auto">
             <Image
