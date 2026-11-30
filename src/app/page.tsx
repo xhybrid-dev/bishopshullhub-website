@@ -8,8 +8,8 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import HeroSection from '@/components/HeroSection';
 import ReviewsCarousel from '@/components/ReviewsCarousel';
 import DroneTourSection from '@/components/DroneTourSection';
-import GrottoBanner from '@/components/christmas/GrottoBanner';
-import { grottoFontVars } from '@/app/christmas2026/fonts';
+import YouthClubBanner from '@/components/youth-club/YouthClubBanner';
+import { youthClubFontVars } from '@/app/youth-club/fonts';
 
 export default function HomePage() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-bg');
@@ -20,8 +20,8 @@ export default function HomePage() {
       {/* Hero Section - Parallax with frosted glass scroll effect */}
       <HeroSection heroImageUrl={heroImage?.imageUrl || "https://picsum.photos/seed/bhh-hero/1200/600"} />
 
-      {/* Santa Grotto promo — hides itself once the event is over */}
-      <GrottoBanner className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${grottoFontVars}`} />
+      {/* Youth Club promo — sits over the bottom edge of the hero */}
+      <YouthClubBanner className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${youthClubFontVars}`} />
 
       {/* Primary Call to Action Cards */}
       <section className="container mx-auto px-4 -mt-2 md:-mt-8 relative z-30">
