@@ -135,7 +135,7 @@ CANCELLATION POLICY:
 - Cancellations less than 4 weeks before the booking date: hire fee is not refundable, only the deposit is returned
 
 COMMUNITY:
-- 100 Club: £5/month membership with a monthly prize draw; profits support Hub improvements
+- 100 Club: £2/month, over 16s only. Three winners are drawn at random from the tickets every month. Money raised helps fund a Sensory Trail in the village. Details at https://bhhub.co.uk/100-club or email bhhub100club@gmail.com
 - "Buy a Brick" memorial scheme available
 - Volunteer opportunities available — contact trustees@bishopshullhub.co.uk
 `.trim();
