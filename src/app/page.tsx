@@ -8,7 +8,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import HeroSection from '@/components/HeroSection';
 import ReviewsCarousel from '@/components/ReviewsCarousel';
 import DroneTourSection from '@/components/DroneTourSection';
-import YouthClubBanner from '@/components/youth-club/YouthClubBanner';
+import PromoBannerRotator from '@/components/PromoBannerRotator';
 import { youthClubFontVars } from '@/app/youth-club/fonts';
 
 export default function HomePage() {
@@ -20,8 +20,8 @@ export default function HomePage() {
       {/* Hero Section - Parallax with frosted glass scroll effect */}
       <HeroSection heroImageUrl={heroImage?.imageUrl || "https://picsum.photos/seed/bhh-hero/1200/600"} />
 
-      {/* Youth Club promo — sits over the bottom edge of the hero */}
-      <YouthClubBanner className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${youthClubFontVars}`} />
+      {/* Youth Club / 100 Club promo (alternates between visits) — sits over the bottom edge of the hero */}
+      <PromoBannerRotator className={`container mx-auto px-4 -mt-12 md:-mt-24 relative z-30 ${youthClubFontVars}`} />
 
       {/* Primary Call to Action Cards */}
       <section className="container mx-auto px-4 -mt-2 md:-mt-8 relative z-30">
@@ -138,9 +138,9 @@ export default function HomePage() {
             },
             {
               title: "Join the 100 Club",
-              desc: "Support your hub and win monthly prizes.",
+              desc: "Just £2 a month. Three winners drawn every month, and you help fund our Sensory Trail.",
               icon: Heart,
-              href: "/community#100-club",
+              href: "/100-club",
               color: "bg-white"
             }
           ].map((item, idx) => (

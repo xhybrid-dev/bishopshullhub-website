@@ -1,0 +1,61 @@
+/* Home page 100 Club promo. Scoped under .hc-banner; mirrors the structure of
+   youth-club-banner.css but in the green-and-gold of the 100 Club poster.
+   Fonts come from the wrapper class (app/youth-club/fonts.ts). */
+.hc-banner{
+  --green:#14532d;--green-2:#1f7a3f;--gold:#f5c518;--cream:#fffbe8;--leaf:#8bc34a;--ink:#0f2a1a;
+  --sticker:0 4px 0 0 rgba(15,42,26,.92),0 8px 18px rgba(15,42,26,.2);
+  --sticker-sm:0 3px 0 0 rgba(15,42,26,.92),0 5px 12px rgba(15,42,26,.14);
+  --fd:var(--font-outfit),system-ui,sans-serif;
+  --fb:var(--font-jakarta),system-ui,-apple-system,'Segoe UI',sans-serif;
+  position:relative;overflow:hidden;isolation:isolate;
+  max-width:56rem;margin-inline:auto;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 32px;padding:28px 32px;
+  border-radius:2rem;border:2px solid var(--ink);color:var(--ink);font-family:var(--fb);line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  background-color:var(--cream);
+  background-image:radial-gradient(circle at 92% 8%,rgba(245,197,24,.4) 0,transparent 40%),radial-gradient(circle at 6% 100%,rgba(139,195,74,.35) 0,transparent 44%),radial-gradient(rgba(20,83,45,.09) 1.2px,transparent 1.2px);
+  background-size:100% 100%,100% 100%,20px 20px;
+  box-shadow:var(--sticker),0 24px 50px -24px rgba(15,42,26,.55)}
+.hc-banner *{box-sizing:border-box}
+.hc-banner p,.hc-banner h2{margin:0}
+.hc-banner ul{margin:0;padding:0;list-style:none}
+.hc-banner svg.lucide{flex:none}
+
+.hc-banner .hcb-float{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;user-select:none}
+.hc-banner .hcb-float span{position:absolute;font-size:2rem;opacity:.16;animation:hcb-floatA 5.5s ease-in-out infinite}
+.hc-banner .hcb-float .a{top:14px;right:36%}
+.hc-banner .hcb-float .b{bottom:10px;right:7%;animation-name:hcb-floatB;animation-duration:6.4s}
+.hc-banner .hcb-float .c{bottom:12px;left:46%;font-size:1.6rem;animation-name:hcb-floatB;animation-duration:7.2s;animation-delay:.8s}
+@keyframes hcb-floatA{50%{transform:translateY(-10px) rotate(6deg)}}
+@keyframes hcb-floatB{50%{transform:translateY(8px) rotate(-7deg)}}
+
+.hc-banner .hcb-text{min-width:0}
+.hc-banner .hcb-eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--fd);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.hc-banner .hcb-eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--gold);border:1.5px solid var(--ink)}
+.hc-banner h2{margin-top:6px;font-family:var(--fd);font-weight:900;letter-spacing:-.025em;line-height:1.05;font-size:clamp(2rem,5vw,3rem);color:var(--green)}
+.hc-banner .hcb-tag{display:inline-block;margin-top:4px;padding:1px 12px 3px;border-radius:16px;border:2px solid var(--ink);background:var(--gold);color:var(--ink);transform:rotate(-1.5deg);box-shadow:var(--sticker-sm)}
+.hc-banner .hcb-blurb{margin-top:10px;max-width:48ch;font-size:.95rem;font-weight:600;line-height:1.5;color:rgba(15,42,26,.85)}
+.hc-banner .hcb-chips{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.hc-banner .hcb-chips li{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:14px;border:2px solid var(--ink);background:#fff;font-weight:800;font-size:.82rem;box-shadow:var(--sticker-sm);transform:rotate(var(--r,0deg))}
+.hc-banner .hcb-chips li.gold{background:var(--gold)}
+.hc-banner .hcb-chips li.leaf{background:var(--leaf)}
+
+.hc-banner .hcb-cta{display:flex;flex-direction:column;align-items:center;gap:12px}
+.hc-banner .hcb-help{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;border-radius:99px;background:var(--green);color:var(--gold);font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.hc-banner .hcb-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;padding:14px 26px;border-radius:99px;border:2px solid var(--ink);background:var(--green);color:var(--gold);
+  font-family:var(--fd);font-weight:900;font-size:1.15rem;line-height:1.2;text-decoration:none;box-shadow:0 5px 0 rgba(15,42,26,.3);transition:transform .15s,box-shadow .15s,background .15s,color .15s}
+.hc-banner .hcb-btn:hover{background:var(--gold);color:var(--ink);transform:translateY(-3px) rotate(-1deg);box-shadow:0 8px 0 rgba(15,42,26,.3)}
+.hc-banner .hcb-btn:active{transform:none}
+.hc-banner .hcb-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hc-banner .hcb-btn svg{width:18px;height:18px;stroke-width:2.6}
+
+@media(max-width:639px){
+  .hc-banner{grid-template-columns:minmax(0,1fr);gap:16px;padding:22px 18px 20px;border-radius:1.5rem}
+  .hc-banner .hcb-blurb{display:none}
+  .hc-banner .hcb-chips{margin-top:14px;gap:8px}
+  .hc-banner .hcb-cta{align-items:stretch}
+  .hc-banner .hcb-help{align-self:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  .hc-banner *{animation:none!important;transition:none!important}
+}

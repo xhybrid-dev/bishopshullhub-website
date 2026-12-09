@@ -1,6 +1,7 @@
 
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Heart, Landmark, Music, Wind, Hand, TreePine, Accessibility, Download, Users } from 'lucide-react';
@@ -190,13 +191,12 @@ export default function CommunityPage() {
           </div>
           <h2 className="text-3xl font-headline font-bold text-primary">Join the 100 Club</h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            The 100 Club is a fantastic way to support the maintenance of the Hub while having a chance to win! 
-            For just £5 a month, you are entered into our monthly prize draw. All profits go directly towards Hub improvements.
+            For just £2 a month you are entered into our monthly draw, with three winners picked at random every month.
+            Your support helps raise funds for the Sensory Trail in our village. Over 16s only.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 rounded-xl px-8">Sign Up Digitally</Button>
-            <Button variant="outline" size="lg" className="rounded-xl px-8">Download Form</Button>
-          </div>
+          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 rounded-xl px-8">
+            <Link href="/100-club">How the 100 Club works</Link>
+          </Button>
         </div>
 
         <div id="buy-a-brick" className="space-y-6 p-10 rounded-[3rem] bg-accent/5 border border-accent/20 scroll-mt-24 shadow-sm hover:shadow-md transition-shadow">
