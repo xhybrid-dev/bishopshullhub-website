@@ -56,7 +56,7 @@
     "genkit": "^1.42.0",
     "lucide-react": "^0.475.0",
     "next": "15.5.9",
-    "node-ical": "^0.20.1",
+    "node-ical": "0.20.0",
     "patch-package": "^8.0.0",
     "react": "^19.2.1",
     "react-day-picker": "^9.11.3",
